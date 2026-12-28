@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+/backend/vendor
+/backend/node_modules
+*.log
+*.jks
+key.properties
+/mobile/build
+/mobile/.dart_tool
